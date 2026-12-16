@@ -3,6 +3,13 @@
   <channel>
     <title>GradeWeft Bridge</title>
     <item>
+      <title>Grade Weft Bridge 0.5.5</title>
+      <description>修正 HDR 色彩設定的還原，改善切換調色情境時的銜接。</description>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/ian9911007/software-releases/releases/download/gradeweft-bridge-v0.5.5-b416/GradeWeft-Bridge-0.5.5-416.zip" length="9705315" type="application/octet-stream" sparkle:version="416" sparkle:shortVersionString="0.5.5" sparkle:edSignature="iIQYMP7j1ye9VTbzYEHvt08OuuNFORho8swz3A0L8PS1sFbo9oP+wLh5h1DXRznfK0seMXc1QgIOdpEnLgCKDw==" />
+    </item>
+    <item>
       <title>Grade Weft Bridge 0.4.1 (409) Public Beta</title>
       <description>改善色相和明暗選區的錨點處理，以及快速操作前的目標確認。七種曲線已用 Duo 模擬器與 Resolve 驗證。此公測的完整實機、HDR、多螢幕與長時間測試仍待驗收。</description>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
