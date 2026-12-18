@@ -3,6 +3,13 @@
   <channel>
     <title>GradeWeft Bridge</title>
     <item>
+      <title>Grade Weft Bridge 0.5.5 (436)</title>
+      <description>改善切換曲線或節點後的快速加點與拖曳，依序處理有效的觸控輸入。</description>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/ian9911007/software-releases/releases/download/gradeweft-bridge-v0.5.5-b436/GradeWeft-Bridge-0.5.5-436.zip" length="9744596" type="application/octet-stream" sparkle:version="436" sparkle:shortVersionString="0.5.5" sparkle:edSignature="/YdJJrgYNAtTlRKHXqKMz7mwvdXRTDGTjCjgDGgjGxbjlefX81kHtwBavMat5Xe9GAE8VT9Y5qKqojuEPzOxBQ==" />
+    </item>
+    <item>
       <title>Grade Weft Bridge 0.5.5</title>
       <description>修正 HDR 色彩設定的還原，改善切換調色情境時的銜接。</description>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
