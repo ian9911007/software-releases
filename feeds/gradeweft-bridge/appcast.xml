@@ -3,6 +3,13 @@
   <channel>
     <title>GradeWeft Bridge</title>
     <item>
+      <title>Grade Weft Bridge 0.5.6</title>
+      <description>更新 Bridge 的自動更新簽章。搭配 Grade Weft 0.5.6 測試雙擊重置與即時計算示波器。</description>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/ian9911007/software-releases/releases/download/gradeweft-bridge-v0.5.6-b452/GradeWeft-Bridge-0.5.6-452.zip" length="9786820" type="application/octet-stream" sparkle:version="452" sparkle:shortVersionString="0.5.6" sparkle:edSignature="CKXaSIDL95GZAsk/c2ra9+3GX9+9/PxZhYkqXKSiUYP3ivhIZvUGk5KA+zagY8zOYzuAIeh3IZCoHl+JRIdjCw==" />
+    </item>
+    <item>
       <title>Grade Weft Bridge 0.5.5 (436)</title>
       <description>改善切換曲線或節點後的快速加點與拖曳，依序處理有效的觸控輸入。</description>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
