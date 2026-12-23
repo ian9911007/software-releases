@@ -2,7 +2,7 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>GradeWeft Bridge</title>
-    <item>
+    <item><title>1.0</title><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/ian9911007/software-releases/releases/download/gradeweft-bridge-v1.0-b512/GradeWeft-Bridge-1.0-512.zip" length="10360944" type="application/octet-stream" sparkle:version="512" sparkle:shortVersionString="1.0" sparkle:edSignature="uHa8OgBmxcXuoYR2bgWrKz9z7WdtaRFVTyM89xNaQODNUeN2N7mObCzjgsByprLDjIx9m5Tmyz+j3lCVIPP1DQ==" /></item><item>
       <title>Grade Weft Bridge 1.0 (479)</title>
       <description>正式版 1.0。改善裝置連線、示波器與介面操作，加入清晰的連線狀態與設定介面。</description>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
