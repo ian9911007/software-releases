@@ -3,6 +3,13 @@
   <channel>
     <title>GradeWeft Bridge</title>
     <item>
+      <title>Grade Weft Bridge 1.0 (479)</title>
+      <description>正式版 1.0。改善裝置連線、示波器與介面操作，加入清晰的連線狀態與設定介面。</description>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/ian9911007/software-releases/releases/download/gradeweft-bridge-v1.0-b479/GradeWeft-Bridge-1.0-479.zip" length="8504780" type="application/octet-stream" sparkle:version="479" sparkle:shortVersionString="1.0" sparkle:edSignature="E0yoVq9LeR758+vDHhAGULZEyiSEERO9IfPQhjzlzFn105C+mZZuXW6KTKVn9CLEGTbxv54zo2d4rz5ldePRDA==" />
+    </item>
+    <item>
       <title>Grade Weft Bridge 0.5.6</title>
       <description>更新 Bridge 的自動更新簽章。搭配 Grade Weft 0.5.6 測試雙擊重置與即時計算示波器。</description>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
