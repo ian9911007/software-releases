@@ -6,6 +6,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <sparkle:bundleIdentifier>com.ian.contourforge.candidate.j11.engine</sparkle:bundleIdentifier>
     <item>
       <title>Contoure Forge 1.0.4</title>
+      <pubDate>Wed, 30 Dec 2026 10:43:07 GMT</pubDate>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ian9911007/software-releases/releases/download/contoure-forge-v1.0.4-b2026123010/Contoure-Forge-1.0.4-Full.pkg" length="662577747" type="application/octet-stream" sparkle:version="2026123010" sparkle:shortVersionString="1.0.4" sparkle:installationType="package" sparkle:edSignature="Hyz+8F2RsfHOK3CQEdXeaWL2xQ5P0q9xuinxaKPMsvBXE5HtfZBifq+z+U4YZ3PhGVZfk89gfRqtOBAV+uSDAw=="></enclosure>
+    </item>
+    <item>
+      <title>Contoure Forge 1.0.4</title>
       <pubDate>Wed, 30 Dec 2026 09:55:26 GMT</pubDate>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/ian9911007/software-releases/releases/download/contoure-forge-v1.0.4-b2026123009/Contoure-Forge-1.0.4-Full.pkg" length="662575700" type="application/octet-stream" sparkle:version="2026123009" sparkle:shortVersionString="1.0.4" sparkle:installationType="package" sparkle:edSignature="ODlVND3KhH+Pbls+09NKjAk6XHDrvQwR6uDkfPeP3pOoA1+asDYjIinE9Icw2/6DVDrI3haOCQk1MpB6254rAw=="></enclosure>
@@ -24,6 +30,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Sdhu/N4qIU+pZTvdF+0tPVu2dCEc8T7PgP7AKcsZAYJGJDIs07loqvmMyU39gf47lUixozrcauHcK1E1UvsSAw==
-length: 2400
+edSignature: IX2jf90aQRTJfhhyTAZ1aqfkZUR7ASpugw1r2GabIwcznq1HBjV2LnZg+3YqMZPsX+3uFIRHKBdj5VbEptWjDg==
+length: 3019
 -->
