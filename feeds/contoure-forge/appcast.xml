@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Contoure Forge</title>
+    <sparkle:bundleIdentifier>com.ian.contourforge.candidate.j11.engine</sparkle:bundleIdentifier>
+    <item>
+      <title>Contoure Forge 1.0.2</title>
+      <pubDate>Wed, 30 Dec 2026 02:54:40 GMT</pubDate>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/ian9911007/software-releases/releases/download/contoure-forge-v1.0.2-b2026123002/Contoure-Forge-1.0.2-Full.pkg" length="662162924" type="application/octet-stream" sparkle:version="2026123002" sparkle:shortVersionString="1.0.2" sparkle:installationType="package" sparkle:edSignature="mlv36EhyzxCnd5oAl4NYgaRu0LIBzbjHq78sI3WzMWw55o1wEf/og+akxDJgx81K6UAKQIE3acj/BUWDS2k0DQ=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: JE9RXf/wrTBN25zizcb28qHv/u/hx7plZIJ0x+xV+6I0z0a5QKVzJvzyCJrZkvAHb0It1G5JVwy9VuM/XHpjCA==
+length: 1162
+-->
